@@ -12,16 +12,24 @@
 </head>
 <body>
 
-<div class="topbar">Chaque dossier est analysé personnellement par Serujan, courtier hypothécaire</div>
-
-<header class="site-header">
+<header class="site-header" id="top">
+  <div class="topbar">Chaque dossier est analysé personnellement par Serujan, courtier hypothécaire · <a href="tel:5147016171">514-701-6171</a></div>
   <div class="container header-inner">
-    <a href="#" class="logo" aria-label="Xperto Hypothèques – accueil">
+    <a href="#top" class="logo" aria-label="Xperto Hypothèques – accueil">
       <img src="https://files.leadconnectorhq.com/file/6a6664e9fddfeb1aa9c232cd/77b7483d-9d9a-4ff9-bd6c-7f790b219be6-1.webp" alt="Xperto – Équipe Héritage" width="120" height="69">
     </a>
+    <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+      <a href="#solution">La solution</a>
+      <a href="#etapes">Comment ça marche</a>
+      <a href="#temoignages">Témoignages</a>
+      <a href="#a-propos">À propos</a>
+      <a href="#faq">FAQ</a>
+    </nav>
     <div class="header-actions">
-      <a href="tel:5147016171" class="header-phone">514-701-6171</a>
       <a href="#admissibilite" class="btn btn-primary btn-sm">Vérifier mon admissibilité</a>
+      <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
     </div>
   </div>
 </header>
@@ -30,43 +38,90 @@
 
   <!-- HERO -->
   <section class="hero">
-    <div class="container hero-inner">
-      <div class="social-proof-pill">
-        <img src="https://files.leadconnectorhq.com/file/6b1689ec671301f30943d7ae/capital-raising-challenge.png" alt="" class="avatars">
-        <span><span class="stars">★★★★★</span> Plus de 300 propriétaires québécois ont déjà vérifié leur admissibilité</span>
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <div class="social-proof-pill">
+          <img src="https://files.leadconnectorhq.com/file/6b1689ec671301f30943d7ae/capital-raising-challenge.png" alt="" class="avatars">
+          <span><span class="stars">★★★★★</span> 300+ propriétaires québécois ont vérifié leur admissibilité</span>
+        </div>
+        <h1>Libérez-vous de vos dettes.<br><span class="accent">Reprenez le contrôle de votre situation financière.</span></h1>
+        <p class="lead">Chez Xperto, nous aidons les propriétaires québécois à se libérer de leurs dettes en réduisant leurs paiements mensuels jusqu'à 60&nbsp;%.</p>
+        <p class="lead-2">Notre expertise : utiliser l'équité de votre maison pour regrouper vos cartes de crédit, marges de crédit et prêts en un seul paiement, même lorsque la banque a dit non.</p>
+        <div class="hero-ctas">
+          <a href="#admissibilite" class="btn btn-gold btn-lg">Vérifier mon admissibilité <span aria-hidden="true">→</span></a>
+          <a href="#video" class="btn btn-ghost btn-lg">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg> Voir la vidéo
+          </a>
+        </div>
+        <ul class="hero-checks">
+          <li>Sans vérification de crédit</li>
+          <li>Sans documents</li>
+          <li>Sans engagement</li>
+        </ul>
       </div>
-      <h1>Libérez-vous de vos dettes.<br><span class="accent">Reprenez le contrôle de votre situation financière.</span></h1>
-      <p class="lead">Chez Xperto, nous aidons les propriétaires québécois à se libérer de leurs dettes en réduisant leurs paiements mensuels jusqu'à 60&nbsp;%.</p>
-      <p class="lead-2">Notre expertise : utiliser l'équité de votre maison pour regrouper vos cartes de crédit, marges de crédit et prêts en un seul paiement, même lorsque la banque a dit non.</p>
+      <div class="hero-visual">
+        <div class="hero-photo-wrap">
+          <img src="https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/5OXP14RP4QHGscOp7yx4/media/78e954f1-ddd1-4df2-b89e-ee6b6d515ff6.png" alt="Serujan Kanesalingam, courtier hypothécaire" class="hero-photo">
+        </div>
+        <div class="float-card float-1">
+          <span class="float-icon">✓</span>
+          <div><strong>1 seul paiement</strong><span>cartes, marges et prêts regroupés</span></div>
+        </div>
+        <div class="float-card float-2">
+          <span class="float-icon gold">★</span>
+          <div><strong>Refus bancaire?</strong><span>Des options existent encore</span></div>
+        </div>
+        <div class="float-card float-3">
+          <div><strong>Serujan Kanesalingam</strong><span>Courtier hypothécaire · 10+ ans</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
 
+  <!-- STATS -->
+  <section class="stats-bar">
+    <div class="container stats-inner">
+      <div><strong>10+</strong><span>années d'expérience hypothécaire</span></div>
+      <div><strong>300+</strong><span>propriétaires ont vérifié leur admissibilité</span></div>
+      <div><strong>jusqu'à 60&nbsp;%</strong><span>de paiements mensuels en moins*</span></div>
+      <div><strong>5,0 ★</strong><span>note de nos clients</span></div>
+    </div>
+  </section>
+
+  <!-- VSL -->
+  <section class="section section-video" id="video">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">2 minutes pour tout comprendre</p>
+        <h2>Serujan vous explique comment votre maison peut effacer vos dettes.</h2>
+      </div>
       <div class="vsl">
-        <div class="vsl-label">🔊 Activez le son : Serujan vous explique tout en 2 minutes</div>
         <div class="vsl-frame">
-          <video id="vsl" controls playsinline preload="metadata" poster="">
+          <video id="vsl" controls playsinline preload="metadata">
             <source src="https://files.leadconnectorhq.com/file/6a66ca5f847bbd8a6427ca24/666c4a1194d44264afdadbf8-2.mp4" type="video/mp4">
             Votre navigateur ne peut pas lire cette vidéo.
           </video>
-          <button class="vsl-play" type="button" aria-label="Lire la vidéo">
+          <button class="vsl-play" type="button" aria-label="Lire la vidéo avec le son">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
           </button>
         </div>
+        <p class="vsl-label">🔊 Activez le son</p>
       </div>
-
-      <a href="#admissibilite" class="btn btn-primary btn-lg">Réserver mon analyse de 15 minutes <span aria-hidden="true">→</span></a>
-      <p class="microcopy">Sans vérification de crédit · Sans documents · Sans engagement</p>
+      <div class="center"><a href="#admissibilite" class="btn btn-primary btn-lg">Réserver mon analyse de 15 minutes <span aria-hidden="true">→</span></a></div>
     </div>
   </section>
 
-  <!-- TRUST BAR -->
-  <section class="trust-bar">
-    <div class="container trust-inner">
-      <div><strong>10+ ans</strong><span>d'expérience hypothécaire</span></div>
-      <div><strong>300+</strong><span>propriétaires accompagnés</span></div>
-      <div><strong>★★★★★</strong><span>avis clients</span></div>
-      <div><strong>#237514</strong><span>licence de courtier</span></div>
+  <!-- LENDERS -->
+  <section class="lenders">
+    <div class="container">
+      <p class="lenders-title">Votre dossier présenté à notre réseau de prêteurs</p>
+      <div class="lender-row" id="lender-logos">
+        <span class="lender-chip">Banques</span>
+        <span class="lender-chip">Prêteurs alternatifs</span>
+        <span class="lender-chip">Prêteurs privés</span>
+      </div>
     </div>
   </section>
-
   <!-- PAIN -->
   <section class="section">
     <div class="container narrow">
@@ -103,8 +158,911 @@
     </div>
   </section>
 
+  <!-- CALCULATOR -->
+  <div class="calc-section">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow eyebrow-light">Simulateur d'économies</p>
+        <h2>Combien pourriez-vous économiser chaque mois?</h2>
+        <p>Entrez vos dettes et votre propriété. Obtenez une estimation en moins d'une minute.</p>
+      </div>
+    </div>
+<section class="private-lending-calculator-only" id="calculator">
+  <style>
+    .private-lending-calculator-only {
+      --blue: #1f5cff;
+      --blue-deep: #071a44;
+      --offwhite: #f7f9fc;
+      --muted: #d8deee;
+      --line: rgba(255,255,255,0.22);
+      --shadow: 0 24px 70px rgba(7,26,68,0.12);
+      --gold: #ffd27a;
+      --olive: #8a8530;
+      --white: #ffffff;
+      --dark: #101010;
+    }
+
+    .private-lending-calculator-only {
+      background: transparent;
+      font-family: 'Manrope', Arial, sans-serif;
+      color: var(--white);
+      width: 100%;
+    }
+
+    .private-lending-calculator-only * {
+      box-sizing: border-box;
+    }
+
+    .plc-container {
+      width: min(1080px, 94%);
+      margin: 0 auto;
+    }
+
+    .plc-box {
+        border-radius: 42px;
+        padding: 34px;
+        border: 1px solid rgba(255,255,255,0.22);
+        background: linear-gradient(
+          180deg,
+          rgba(96,165,250,0.22) 0%,
+          rgba(21,94,239,0.16) 45%,
+          rgba(7,26,68,0.30) 100%
+        );
+
+        /* Glass effect */
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+
+        box-shadow:
+          0 20px 60px rgba(0,0,0,.18),
+          inset 0 1px 0 rgba(255,255,255,.08);
+      }
+
+    .plc-steps {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 26px;
+      flex-wrap: wrap;
+    }
+
+    .plc-step-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border: 1px solid rgba(255,255,255,0.18);
+      background: rgba(255,255,255,0.12);
+      color: rgba(255,255,255,0.62);
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 800;
+      line-height: 1;
+    }
+
+    .plc-step-pill span {
+      width: 22px;
+      height: 22px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid rgba(255,255,255,0.35);
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .plc-step-pill.active,
+    .plc-step-pill.done {
+      background: #155eef;
+      color: #ffffff;
+      border-color: #155eef;
+    }
+
+    .plc-step-line {
+      width: 34px;
+      height: 1px;
+      background: rgba(255,255,255,0.22);
+    }
+
+    .plc-panel {
+      display: none;
+    }
+
+    .plc-panel.active {
+      display: block;
+    }
+
+    .plc-panel-head {
+      margin-bottom: 24px;
+    }
+
+    .plc-panel-head h3 {
+      margin: 0 0 8px;
+      color: var(--white);
+      font-size: clamp(24px, 3vw, 34px);
+      line-height: 1.12;
+      letter-spacing: -0.04em;
+      font-weight: 800;
+    }
+
+    .plc-panel-head p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.55;
+      max-width: 720px;
+      font-weight: 500;
+    }
+
+    .plc-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+      align-items: start;
+    }
+
+    .plc-card {
+      border: 1px solid var(--line);
+      border-radius: 26px;
+      padding: 22px;
+      background: rgba(255,255,255,0.07);
+      /* REMOVED: backdrop-filter — expensive on slider interactions */
+    }
+
+    .plc-row {
+      margin-bottom: 24px;
+    }
+
+    .plc-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .plc-row label {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      font-weight: 800;
+      color: #ffffff;
+      margin-bottom: 10px;
+      font-size: 14px;
+      line-height: 1.4;
+    }
+
+    .plc-value {
+      color: #bad8ff;
+      white-space: nowrap;
+      font-weight: 800;
+    }
+
+    .plc-row input[type="range"] {
+      width: 100%;
+      accent-color: #155eef;
+      cursor: pointer;
+    }
+
+    .plc-range-minmax {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 6px;
+      color: rgba(255,255,255,0.62);
+      font-size: 11px;
+      font-weight: 600;
+    }
+
+    .plc-input {
+      width: 100%;
+      height: 48px;
+      border-radius: 14px;
+      border: 1px solid rgba(255,255,255,0.18);
+      background: transparent;
+      color: #ffffff;
+      outline: none;
+      padding: 0 14px;
+      font-family: inherit;
+      font-weight: 700;
+    }
+
+    .plc-input::placeholder {
+      color: rgba(255,255,255,0.45);
+    }
+
+    .plc-total-box {
+      border: 1px solid #155eef;
+      border-radius: 22px;
+      padding: 24px;
+      text-align: center;
+      background: #06086B;
+    }
+
+    .plc-total-box small {
+      display: block;
+      color: #bad8ff;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .plc-total-box strong {
+      display: block;
+      color: #ffffff;
+      font-size: clamp(34px, 5vw, 52px);
+      line-height: 1;
+      letter-spacing: -0.05em;
+      font-weight: 800;
+    }
+
+    .plc-note {
+      margin-top: 14px;
+      color: rgba(255,255,255,0.68);
+      font-size: 12px;
+      line-height: 1.5;
+      font-weight: 500;
+    }
+
+    .plc-result-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 18px;
+    }
+
+    .plc-result {
+      background: rgba(255,255,255,0.10);
+      border-radius: 22px;
+      padding: 18px;
+      border: 1px solid var(--line);
+    }
+
+    .plc-result small {
+      color: #bad8ff;
+      font-weight: 800;
+      font-size: 11px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .plc-result strong {
+      display: block;
+      color: var(--white);
+      font-size: 23px;
+      line-height: 1.1;
+      margin-top: 8px;
+      letter-spacing: -0.04em;
+      font-weight: 800;
+    }
+
+    .plc-summary-main {
+      border: 1px solid #155eef;
+      border-radius: 26px;
+      padding: 28px;
+      text-align: center;
+      background: rgba(21,94,239,0.10);
+      margin-bottom: 22px;
+    }
+
+    .plc-summary-main small {
+      display: block;
+      color: #bad8ff;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .plc-summary-main strong {
+      display: block;
+      color: #ffffff;
+      font-size: clamp(44px, 6vw, 72px);
+      line-height: 1;
+      letter-spacing: -0.06em;
+      font-weight: 800;
+    }
+
+    .plc-summary-split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-top: 18px;
+    }
+
+    .plc-summary-split div {
+      background: rgba(255,255,255,0.09);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 18px;
+    }
+
+    .plc-summary-split small {
+      font-size: 10px;
+      margin-bottom: 8px;
+    }
+
+    .plc-summary-split strong {
+      font-size: 24px;
+      letter-spacing: -0.04em;
+    }
+
+    .plc-detail-box {
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 20px;
+      background: rgba(255,255,255,0.07);
+      color: rgba(255,255,255,0.78);
+      font-size: 14px;
+      line-height: 1.55;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+
+    .plc-detail-box strong {
+      color: #ffffff;
+    }
+
+    .plc-cta-box {
+      background: rgba(0,0,0,0.72);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 24px;
+      padding: 28px;
+      text-align: center;
+    }
+
+    .plc-cta-box h4 {
+      margin: 0 0 8px;
+      color: #ffffff;
+      font-size: 26px;
+      line-height: 1.15;
+      letter-spacing: -0.04em;
+      font-weight: 800;
+    }
+
+    .plc-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      margin-top: 22px;
+    }
+
+    .plc-btn {
+      border: 0;
+      outline: none;
+      cursor: pointer;
+      border-radius: 999px;
+      padding: 14px 24px;
+      font-family: inherit;
+      font-weight: 800;
+      font-size: 14px;
+      line-height: 1;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    .plc-btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .plc-btn-primary,
+    .plc-btn-gold {
+      background: linear-gradient(135deg, #ffffff 0%, #f4f8ff 45%, #dce9ff 100%) !important;
+      color: #061341 !important;
+      border: 1px solid rgba(255,255,255,0.85) !important;
+      box-shadow: 0 10px 24px rgba(255,255,255,0.12) !important;
+    }
+
+    .plc-btn-primary:hover,
+    .plc-btn-gold:hover {
+      background: linear-gradient(135deg, #ffffff 0%, #eef5ff 45%, #cfe0ff 100%) !important;
+      color: #061341 !important;
+      transform: translateY(-1px);
+    }
+
+    .plc-btn-secondary {
+      background: transparent;
+      color: #ffffff;
+      border: 1px solid rgba(255,255,255,0.42);
+    }
+
+    .plc-btn:disabled {
+      opacity: 0.35;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    @media (max-width: 900px) {
+      .plc-container { width: min(720px, 94%); }
+      .plc-grid { grid-template-columns: 1fr; }
+      .plc-result-grid { grid-template-columns: 1fr; }
+      .plc-box { padding: 26px; border-radius: 30px; }
+    }
+
+    @media (max-width: 560px) {
+      .plc-steps { justify-content: flex-start; gap: 8px; }
+      .plc-step-line { display: none; }
+      .plc-step-pill { padding: 8px 12px; font-size: 12px; }
+      .plc-panel-head h3 { font-size: 24px; }
+      .plc-panel-head p { font-size: 14px; }
+      .plc-card { padding: 18px; border-radius: 22px; }
+      .plc-row label { flex-direction: column; gap: 4px; font-size: 13px; }
+      .plc-summary-split { grid-template-columns: 1fr; }
+      .plc-nav { flex-direction: column-reverse; align-items: stretch; }
+      .plc-btn { width: 100%; }
+    }
+  </style>
+
+  <div class="plc-container">
+    <div class="plc-steps">
+      <div class="plc-step-pill active" id="plcStepPill1"><span>1</span> Vos dettes</div>
+      <div class="plc-step-line"></div>
+      <div class="plc-step-pill" id="plcStepPill2"><span>2</span> Votre propriété</div>
+      <div class="plc-step-line"></div>
+      <div class="plc-step-pill" id="plcStepPill3"><span>3</span> Vos économies</div>
+    </div>
+
+    <div class="plc-box">
+      <div class="plc-panel active" id="plcPanel1">
+        <div class="plc-panel-head">
+          <h3>Entrez vos dettes actuelles</h3>
+          <p>Ajoutez les dettes que vous souhaitez rembourser grâce au refinancement. Cela aide à estimer dans quelle mesure la pression mensuelle pourrait être réduite.</p>
+        </div>
+        <div class="plc-grid">
+          <div class="plc-card">
+            <div class="plc-row">
+              <label>Solde des cartes de crédit <span class="plc-value" id="plcCreditCardsText">15 000 $</span></label>
+              <input type="range" id="plcCreditCards" min="0" max="100000" step="1000" value="15000" aria-label="Solde des cartes de crédit">
+              <div class="plc-range-minmax"><span>0 $</span><span>100 000 $</span></div>
+            </div>
+            <div class="plc-row">
+              <label for="plcCreditCardsPayment">Paiement mensuel des cartes de crédit</label>
+              <input class="plc-input" type="number" id="plcCreditCardsPayment" min="0" value="600" placeholder="Exemple : 600" aria-label="Paiement mensuel des cartes de crédit">
+            </div>
+            <div class="plc-row">
+              <label>Solde des marges de crédit <span class="plc-value" id="plcCreditLinesText">5 000 $</span></label>
+              <input type="range" id="plcCreditLines" min="0" max="100000" step="1000" value="5000" aria-label="Solde des marges de crédit">
+              <div class="plc-range-minmax"><span>0 $</span><span>100 000 $</span></div>
+            </div>
+            <div class="plc-row">
+              <label for="plcCreditLinesPayment">Paiement mensuel des marges de crédit</label>
+              <input class="plc-input" type="number" id="plcCreditLinesPayment" min="0" value="250" placeholder="Exemple : 250" aria-label="Paiement mensuel des marges de crédit">
+            </div>
+          </div>
+          <div class="plc-card">
+            <div class="plc-row">
+              <label>Solde des prêts personnels <span class="plc-value" id="plcPersonalLoansText">8 000 $</span></label>
+              <input type="range" id="plcPersonalLoans" min="0" max="100000" step="1000" value="8000" aria-label="Solde des prêts personnels">
+              <div class="plc-range-minmax"><span>0 $</span><span>100 000 $</span></div>
+            </div>
+            <div class="plc-row">
+              <label for="plcPersonalLoansPayment">Paiement mensuel des prêts personnels</label>
+              <input class="plc-input" type="number" id="plcPersonalLoansPayment" min="0" value="300" placeholder="Exemple : 300" aria-label="Paiement mensuel des prêts personnels">
+            </div>
+            <div class="plc-row">
+              <label>Solde des prêts auto / autres dettes <span class="plc-value" id="plcOtherDebtsText">0 $</span></label>
+              <input type="range" id="plcOtherDebts" min="0" max="100000" step="1000" value="0" aria-label="Solde des prêts auto et autres dettes">
+              <div class="plc-range-minmax"><span>0 $</span><span>100 000 $</span></div>
+            </div>
+            <div class="plc-row">
+              <label for="plcOtherDebtsPayment">Paiement mensuel prêt auto / autre</label>
+              <input class="plc-input" type="number" id="plcOtherDebtsPayment" min="0" value="0" placeholder="Exemple : 250" aria-label="Paiement mensuel prêt auto ou autre">
+            </div>
+          </div>
+        </div>
+        <div style="margin-top:22px;" class="plc-total-box">
+          <small>Total des dettes à consolider</small>
+          <strong id="plcTotalDebts">28 000 $</strong>
+        </div>
+        <div class="plc-nav">
+          <button class="plc-btn plc-btn-secondary" disabled>← Précédent</button>
+          <button class="plc-btn plc-btn-primary" type="button" data-next="2">Continuer →</button>
+        </div>
+      </div>
+
+      <div class="plc-panel" id="plcPanel2">
+        <div class="plc-panel-head">
+          <h3>Votre propriété et votre hypothèque actuelles</h3>
+          <p>Ajoutez maintenant la valeur de votre propriété et le solde de votre hypothèque. Cela aide à estimer si votre valeur nette peut soutenir une consolidation de dettes.</p>
+        </div>
+        <div class="plc-grid">
+          <div class="plc-card">
+            <div class="plc-row">
+              <label>Valeur estimée de la propriété <span class="plc-value" id="plcPropertyValueText">750 000 $</span></label>
+              <input type="range" id="plcPropertyValue" min="250000" max="2500000" step="25000" value="750000" aria-label="Valeur estimée de la propriété">
+              <div class="plc-range-minmax"><span>250 000 $</span><span>2 500 000 $</span></div>
+            </div>
+            <div class="plc-row">
+              <label>Solde hypothécaire actuel <span class="plc-value" id="plcMortgageBalanceText">420 000 $</span></label>
+              <input type="range" id="plcMortgageBalance" min="0" max="2000000" step="25000" value="420000" aria-label="Solde hypothécaire actuel">
+              <div class="plc-range-minmax"><span>0 $</span><span>2 000 000 $</span></div>
+            </div>
+            <div class="plc-row">
+              <label for="plcCurrentMortgagePayment">Paiement hypothécaire mensuel actuel</label>
+              <input class="plc-input" type="number" id="plcCurrentMortgagePayment" min="0" value="2200" placeholder="Exemple : 2200" aria-label="Paiement hypothécaire mensuel actuel">
+              <div class="plc-note">N'incluez pas les taxes, les assurances ou les frais de copropriété.</div>
+            </div>
+          </div>
+          <div class="plc-card">
+            <div class="plc-detail-box" style="margin-bottom:18px;">
+              <strong>Explication simple :</strong><br>
+              Nous examinons la valeur de votre propriété et le solde hypothécaire pour estimer si votre valeur nette peut soutenir une consolidation de dettes.
+            </div>
+            <div class="plc-total-box">
+              <small>Équité estimée de la propriété</small>
+              <strong id="plcAvailableEquity">330 000 $</strong>
+            </div>
+          </div>
+        </div>
+        <div class="plc-nav">
+          <button class="plc-btn plc-btn-secondary" type="button" data-prev="1">← Précédent</button>
+          <button class="plc-btn plc-btn-primary" type="button" data-next="3">Continuer →</button>
+        </div>
+      </div>
+
+      <div class="plc-panel" id="plcPanel3">
+        <div class="plc-panel-head">
+          <h3>Résumé de votre résultat potentiel</h3>
+          <p>Cette estimation montre comment vos paiements mensuels pourraient changer si vos dettes étaient consolidées par refinancement.</p>
+        </div>
+        <div class="plc-grid">
+          <div>
+            <div class="plc-summary-main">
+              <small>Économies mensuelles potentielles</small>
+              <strong id="plcMonthlySavings">0 $</strong>
+              <div class="plc-summary-split">
+                <div><small>Économies annuelles</small><strong id="plcAnnualSavings">0 $</strong></div>
+                <div><small>Sur 5 ans</small><strong id="plcFiveYearSavings">0 $</strong></div>
+              </div>
+            </div>
+            <div class="plc-detail-box">
+              <strong>Estimation complète de consolidation :</strong><br>
+              <span id="plcConsolidationText">0 $ de dettes pourraient être examinés pour consolidation dans votre nouveau plan hypothécaire.</span>
+            </div>
+          </div>
+          <div>
+            <div class="plc-result-grid">
+              <div class="plc-result"><small>Paiements actuels des dettes</small><strong id="plcCurrentDebtPayments">0 $/mois</strong></div>
+              <div class="plc-result"><small>Nouveau paiement estimé</small><strong id="plcNewDebtPayment">0 $/mois</strong></div>
+              <div class="plc-result"><small>Dette examinée</small><strong id="plcDebtReviewed">0 $</strong></div>
+            </div>
+            <div class="plc-cta-box" style="margin-top:18px;">
+              <h4>Voulez-vous qu'un spécialiste examine ces chiffres?</h4>
+              <button class="plc-btn plc-btn-primary" type="button" id="plcOpenPopupBtn" style="margin-top:8px;width:100%;">Prendre rendez-vous</button>
+            </div>
+            <div class="plc-note">Estimation seulement. Cela ne garantit pas l'approbation, les économies, le montant du prêt, le taux d'intérêt ou les conditions du prêteur. Les options finales dépendent de votre dossier complet et de l'analyse du prêteur.</div>
+          </div>
+        </div>
+        <div class="plc-nav">
+          <button class="plc-btn plc-btn-secondary" type="button" data-prev="2">← Précédent</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var root = document.getElementById("calculator");
+      var started = false;
+      var attempts = 0;
+
+      function initializeCalculator() {
+        if (started) return;
+        root = document.getElementById("calculator");
+        if (!root) return retry();
+        var requiredIds = [
+          "plcPanel1", "plcPanel2", "plcPanel3",
+          "plcCreditCards", "plcCreditCardsPayment",
+          "plcCreditLines", "plcCreditLinesPayment",
+          "plcPersonalLoans", "plcPersonalLoansPayment",
+          "plcOtherDebts", "plcOtherDebtsPayment",
+          "plcPropertyValue", "plcMortgageBalance",
+          "plcCurrentMortgagePayment", "plcMonthlySavings",
+          "plcAnnualSavings", "plcFiveYearSavings"
+        ];
+        if (!requiredIds.every(function (id) {
+          return !!root.querySelector('[id="' + id + '"]');
+        })) return retry();
+        started = true;
+        setupCalculator();
+      }
+
+      function retry() {
+        if (++attempts <= 100) setTimeout(initializeCalculator, 100);
+        else console.error("PLC: calculator HTML was not found; initialization stopped.");
+      }
+
+      function setupCalculator() {
+      function get(id) { return root.querySelector('[id="' + id + '"]'); }
+      var FIXED_LTV = 0.75;
+      var FIXED_RATE = 0.12;
+      var GHL_POPUP_BUTTON_SELECTOR = "#button-UFNr-E_soT0";
+      var DEBUG_GHL_FIELDS = false;
+
+      var panels = [
+        get("plcPanel1"),
+        get("plcPanel2"),
+        get("plcPanel3")
+      ];
+
+      var pills = [
+        get("plcStepPill1"),
+        get("plcStepPill2"),
+        get("plcStepPill3")
+      ];
+
+      var inputs = {
+        creditCards:            get("plcCreditCards"),
+        creditCardsPayment:     get("plcCreditCardsPayment"),
+        creditLines:            get("plcCreditLines"),
+        creditLinesPayment:     get("plcCreditLinesPayment"),
+        personalLoans:          get("plcPersonalLoans"),
+        personalLoansPayment:   get("plcPersonalLoansPayment"),
+        otherDebts:             get("plcOtherDebts"),
+        otherDebtsPayment:      get("plcOtherDebtsPayment"),
+        propertyValue:          get("plcPropertyValue"),
+        mortgageBalance:        get("plcMortgageBalance"),
+        currentMortgagePayment: get("plcCurrentMortgagePayment")
+      };
+
+      var output = {
+        creditCardsText:    get("plcCreditCardsText"),
+        creditLinesText:    get("plcCreditLinesText"),
+        personalLoansText:  get("plcPersonalLoansText"),
+        otherDebtsText:     get("plcOtherDebtsText"),
+        totalDebts:         get("plcTotalDebts"),
+        propertyValueText:  get("plcPropertyValueText"),
+        mortgageBalanceText:get("plcMortgageBalanceText"),
+        availableEquity:    get("plcAvailableEquity"),
+        monthlySavings:     get("plcMonthlySavings"),
+        annualSavings:      get("plcAnnualSavings"),
+        fiveYearSavings:    get("plcFiveYearSavings"),
+        consolidationText:  get("plcConsolidationText"),
+        currentDebtPayments:get("plcCurrentDebtPayments"),
+        newDebtPayment:     get("plcNewDebtPayment"),
+        debtReviewed:       get("plcDebtReviewed")
+      };
+
+      var latestCalcData = {};
+
+      function money(value) {
+        return new Intl.NumberFormat("fr-CA", {
+          style: "currency",
+          currency: "CAD",
+          maximumFractionDigits: 0
+        }).format(Math.max(Number(value) || 0, 0));
+      }
+
+      function cleanNumber(value) {
+        return Math.round(Math.max(Number(value) || 0, 0)).toString();
+      }
+
+      function numberValue(input) {
+        if (!input) return 0;
+        return Math.max(Number(input.value) || 0, 0);
+      }
+
+      function calculateSavings() {
+        var creditCards          = numberValue(inputs.creditCards);
+        var creditLines          = numberValue(inputs.creditLines);
+        var personalLoans        = numberValue(inputs.personalLoans);
+        var otherDebts           = numberValue(inputs.otherDebts);
+        var creditCardsPayment   = numberValue(inputs.creditCardsPayment);
+        var creditLinesPayment   = numberValue(inputs.creditLinesPayment);
+        var personalLoansPayment = numberValue(inputs.personalLoansPayment);
+        var otherDebtsPayment    = numberValue(inputs.otherDebtsPayment);
+        var property             = numberValue(inputs.propertyValue);
+        var mortgage             = numberValue(inputs.mortgageBalance);
+        var currentMortgagePayment = numberValue(inputs.currentMortgagePayment);
+
+        var totalDebts           = creditCards + creditLines + personalLoans + otherDebts;
+        var currentDebtPayments  = creditCardsPayment + creditLinesPayment + personalLoansPayment + otherDebtsPayment;
+        var maxLoanAtLtv         = property * FIXED_LTV;
+        var availableRoom        = Math.max(maxLoanAtLtv - mortgage, 0);
+        var debtReviewed         = Math.min(totalDebts, availableRoom);
+        var newEstimatedPayment  = debtReviewed * FIXED_RATE / 12;
+        var monthlySavings       = Math.max(currentDebtPayments - newEstimatedPayment, 0);
+        var annualSavings        = monthlySavings * 12;
+        var fiveYearSavings      = annualSavings * 5;
+
+        if (output.creditCardsText)    output.creditCardsText.textContent    = money(creditCards);
+        if (output.creditLinesText)    output.creditLinesText.textContent    = money(creditLines);
+        if (output.personalLoansText)  output.personalLoansText.textContent  = money(personalLoans);
+        if (output.otherDebtsText)     output.otherDebtsText.textContent     = money(otherDebts);
+        if (output.totalDebts)         output.totalDebts.textContent         = money(totalDebts);
+        if (output.propertyValueText)  output.propertyValueText.textContent  = money(property);
+        if (output.mortgageBalanceText)output.mortgageBalanceText.textContent= money(mortgage);
+        if (output.availableEquity)    output.availableEquity.textContent    = money(availableRoom);
+        if (output.monthlySavings)     output.monthlySavings.textContent     = money(monthlySavings);
+        if (output.annualSavings)      output.annualSavings.textContent      = money(annualSavings);
+        if (output.fiveYearSavings)    output.fiveYearSavings.textContent    = money(fiveYearSavings);
+        if (output.currentDebtPayments)output.currentDebtPayments.textContent= money(currentDebtPayments) + "/mois";
+        if (output.newDebtPayment)     output.newDebtPayment.textContent     = money(newEstimatedPayment) + "/mois";
+        if (output.debtReviewed)       output.debtReviewed.textContent       = money(debtReviewed);
+
+        if (output.consolidationText) {
+          output.consolidationText.textContent = totalDebts > availableRoom
+            ? money(debtReviewed) + " pourraient être examinés pour consolidation selon l'estimation actuelle de la propriété. Une partie des dettes pourrait rester à l'extérieur du plan de refinancement."
+            : money(debtReviewed) + " de dettes pourraient être examinés pour consolidation dans votre nouveau plan hypothécaire.";
+        }
+
+        latestCalcData = {
+          credit_card_balance:      cleanNumber(creditCards),
+          credit_card_payment:      cleanNumber(creditCardsPayment),
+          credit_line_balance:      cleanNumber(creditLines),
+          credit_line_payment:      cleanNumber(creditLinesPayment),
+          personal_loan_balance:    cleanNumber(personalLoans),
+          personal_loan_payment:    cleanNumber(personalLoansPayment),
+          car_loan_balance:         cleanNumber(otherDebts),
+          car_loan_payment:         cleanNumber(otherDebtsPayment),
+          property_value:           cleanNumber(property),
+          mortgage_balance:         cleanNumber(mortgage),
+          current_mortgage_payment: cleanNumber(currentMortgagePayment),
+          total_current_payments:   cleanNumber(currentDebtPayments),
+          debt_reviewed:            cleanNumber(debtReviewed),
+          new_monthly_payment:      cleanNumber(newEstimatedPayment),
+          monthly_savings:          cleanNumber(monthlySavings),
+          annual_savings:           cleanNumber(annualSavings),
+          "5_year_savings":         cleanNumber(fiveYearSavings),
+          calc_completed:           "Oui",
+          calculator_source:        "Calculateur de prêt privé - Français",
+          calc_total_debt:          cleanNumber(totalDebts),
+          calc_equity_room:         cleanNumber(availableRoom),
+          calc_current_payment:     cleanNumber(currentDebtPayments),
+          calc_new_payment:         cleanNumber(newEstimatedPayment),
+          calc_monthly_saving:      cleanNumber(monthlySavings),
+          calc_annual_saving:       cleanNumber(annualSavings),
+          calc_fiveyear_saving:     cleanNumber(fiveYearSavings)
+        };
+
+        sessionStorage.setItem("private_lending_calc_data_fr", JSON.stringify(latestCalcData));
+      }
+
+      function setGHLField(fieldKey, value) {
+        var selectors = [
+          'input[name="' + fieldKey + '"]',
+          'textarea[name="' + fieldKey + '"]',
+          'select[name="' + fieldKey + '"]',
+          'input[name="contact.' + fieldKey + '"]',
+          'textarea[name="contact.' + fieldKey + '"]',
+          'select[name="contact.' + fieldKey + '"]',
+          'input[data-q="' + fieldKey + '"]',
+          'textarea[data-q="' + fieldKey + '"]',
+          'select[data-q="' + fieldKey + '"]',
+          '[data-q="' + fieldKey + '"] input',
+          '[data-q="' + fieldKey + '"] textarea',
+          '[data-q="' + fieldKey + '"] select'
+        ];
+
+        for (var i = 0; i < selectors.length; i++) {
+          var field = document.querySelector(selectors[i]);
+          if (field) {
+            field.value = value;
+            field.dispatchEvent(new Event("input",  { bubbles: true }));
+            field.dispatchEvent(new Event("change", { bubbles: true }));
+            field.dispatchEvent(new Event("blur",   { bubbles: true }));
+            if (DEBUG_GHL_FIELDS) console.log("GHL field filled:", fieldKey, value);
+            return true;
+          }
+        }
+        if (DEBUG_GHL_FIELDS) console.log("GHL field not found:", fieldKey);
+        return false;
+      }
+
+      function fillGHLHiddenFieldsFromStorage() {
+        var savedData = sessionStorage.getItem("private_lending_calc_data_fr");
+        var data = latestCalcData;
+        try {
+          data = JSON.parse(savedData) || latestCalcData;
+        } catch (e) {
+          data = latestCalcData;
+        }
+
+        var allFilled = true;
+        var keys = Object.keys(data);
+        for (var i = 0; i < keys.length; i++) {
+          if (!setGHLField(keys[i], data[keys[i]])) {
+            allFilled = false;
+          }
+        }
+        return allFilled;
+      }
+
+      function showStep(stepNumber) {
+        panels.forEach(function (panel, index) {
+          if (!panel) return;
+          panel.classList.toggle("active", index === stepNumber - 1);
+        });
+        pills.forEach(function (pill, index) {
+          if (!pill) return;
+          pill.classList.remove("active", "done");
+          var pillNumber = pill.querySelector("span");
+          if (!pillNumber) return;
+          if (index + 1 < stepNumber) {
+            pill.classList.add("done");
+            pillNumber.textContent = "✓";
+          } else if (index + 1 === stepNumber) {
+            pill.classList.add("active");
+            pillNumber.textContent = index + 1;
+          } else {
+            pillNumber.textContent = index + 1;
+          }
+        });
+        calculateSavings();
+      }
+
+      Object.keys(inputs).forEach(function(key) {
+        var input = inputs[key];
+        if (input) {
+          input.addEventListener("input",  calculateSavings);
+          input.addEventListener("change", calculateSavings);
+        }
+      });
+
+      root.querySelectorAll("[data-next]").forEach(function (button) {
+        button.addEventListener("click", function () {
+          showStep(Number(this.getAttribute("data-next")));
+        });
+      });
+
+      root.querySelectorAll("[data-prev]").forEach(function (button) {
+        button.addEventListener("click", function () {
+          showStep(Number(this.getAttribute("data-prev")));
+        });
+      });
+
+      root.addEventListener("click", function (event) {
+        var customStartButton = event.target.closest("#plcOpenPopupBtn");
+        if (!customStartButton) return;
+
+        event.preventDefault();
+        calculateSavings();
+
+        setTimeout(function () {
+          var wrapper = document.querySelector(GHL_POPUP_BUTTON_SELECTOR);
+          if (!wrapper) {
+            console.log("Popup wrapper not found:", GHL_POPUP_BUTTON_SELECTOR);
+            return;
+          }
+
+          var clickable = wrapper.querySelector("button") ||
+                          wrapper.querySelector("a") ||
+                          wrapper.querySelector('[role="button"]') ||
+                          wrapper;
+
+          clickable.dispatchEvent(new MouseEvent("click", { bubbles: true, cancelable: true, view: window }));
+
+          var attempts = 0;
+          var fillHiddenFieldsTimer = setInterval(function () {
+            attempts++;
+            var done = fillGHLHiddenFieldsFromStorage();
+
+            // FIX: stop early if all fields filled, or after 30 attempts
+            if (done || attempts >= 30) {
+              clearInterval(fillHiddenFieldsTimer);
+            }
+          }, 300);
+
+        }, 300);
+      });
+
+      calculateSavings();
+      console.info("PLC: initialized; savings outputs updated.");
+      } // end setupCalculator
+
+      // Initialize only when the GHL-rendered calculator is present.
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", initializeCalculator, { once: true });
+      } else {
+        initializeCalculator();
+      }
+    })();
+  </script>
+</section>
+  </div>
+
   <!-- SOLUTION + BENEFITS -->
-  <section class="section">
+  <section class="section" id="solution">
     <div class="container">
       <div class="section-head">
         <p class="eyebrow">La solution</p>
@@ -165,7 +1123,7 @@
   </section>
 
   <!-- PROCESS -->
-  <section class="section">
+  <section class="section" id="etapes">
     <div class="container">
       <div class="section-head">
         <p class="eyebrow">Comment ça fonctionne</p>
@@ -185,6 +1143,7 @@
   <section class="section section-form" id="admissibilite">
     <div class="container form-wrap">
       <div class="form-intro">
+        <p class="highlight">✓ Bonne nouvelle : vous pourriez être admissible. Complétez votre demande ci-contre.</p>
         <p class="eyebrow eyebrow-light">Étape 1 · 2 minutes</p>
         <h2>Vérifiez votre admissibilité.</h2>
         <p>Répondez à quelques questions sur votre propriété et vos dettes. Si votre dossier correspond, vous pourrez réserver votre analyse de 15 minutes avec Serujan.</p>
@@ -209,7 +1168,7 @@
   </section>
 
   <!-- TESTIMONIALS -->
-  <section class="section">
+  <section class="section" id="temoignages">
     <div class="container">
       <div class="section-head">
         <p class="eyebrow">Leurs expériences</p>
@@ -242,7 +1201,7 @@
   </section>
 
   <!-- ABOUT -->
-  <section class="section section-soft">
+  <section class="section section-soft" id="a-propos">
     <div class="container about">
       <img class="about-photo" src="https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/5OXP14RP4QHGscOp7yx4/media/78e954f1-ddd1-4df2-b89e-ee6b6d515ff6.png" alt="Serujan Kanesalingam, courtier hypothécaire" loading="lazy">
       <div>
@@ -256,7 +1215,7 @@
   </section>
 
   <!-- FAQ -->
-  <section class="section">
+  <section class="section" id="faq">
     <div class="container narrow">
       <div class="section-head">
         <p class="eyebrow">FAQ</p>
@@ -311,6 +1270,77 @@
   </div>
   <div class="container footer-bottom">© <span id="year">2026</span> Xperto Hypothèques. Tous droits réservés.</div>
 </footer>
+
+
+<!-- Bridge for the calculator's GHL_POPUP_BUTTON_SELECTOR: opens the eligibility popup -->
+<div id="button-UFNr-E_soT0" hidden><button type="button" data-open-quiz>Prendre rendez-vous</button></div>
+
+<!-- ELIGIBILITY POPUP -->
+<div class="quiz" id="quiz" role="dialog" aria-modal="true" aria-labelledby="quiz-title" hidden>
+  <div class="quiz-backdrop" data-close-quiz></div>
+  <div class="quiz-panel">
+    <button class="quiz-close" type="button" aria-label="Fermer" data-close-quiz>×</button>
+    <div class="quiz-progress"><span id="quiz-bar"></span></div>
+    <p class="quiz-step-label" id="quiz-step-label">Question 1 de 4</p>
+
+    <div class="quiz-step active" data-step="1">
+      <h2 id="quiz-title">Êtes-vous propriétaire d'une maison ou d'un condo au Québec?</h2>
+      <p class="quiz-hint">Réponse en moins de 30 secondes.</p>
+      <div class="quiz-options">
+        <button type="button" data-answer="owner" data-value="oui">Oui</button>
+        <button type="button" data-answer="owner" data-value="non">Non</button>
+      </div>
+    </div>
+
+    <div class="quiz-step" data-step="2">
+      <h2>Quel est le total approximatif de vos dettes?</h2>
+      <p class="quiz-hint">Cartes de crédit, marges de crédit, prêts personnels, prêt auto.</p>
+      <div class="quiz-options">
+        <button type="button" data-answer="debt" data-value="moins-10k">Moins de 10 000 $</button>
+        <button type="button" data-answer="debt" data-value="10-25k">10 000 $ – 25 000 $</button>
+        <button type="button" data-answer="debt" data-value="25-50k">25 000 $ – 50 000 $</button>
+        <button type="button" data-answer="debt" data-value="50k-plus">50 000 $ et plus</button>
+      </div>
+    </div>
+
+    <div class="quiz-step" data-step="3">
+      <h2>Quelle est votre principale source de revenus?</h2>
+      <div class="quiz-options">
+        <button type="button" data-answer="income" data-value="emploi">Emploi salarié</button>
+        <button type="button" data-answer="income" data-value="autonome">Travail autonome</button>
+        <button type="button" data-answer="income" data-value="retraite">Retraite / pension</button>
+        <button type="button" data-answer="income" data-value="autre">Autre</button>
+      </div>
+    </div>
+
+    <div class="quiz-step" data-step="4">
+      <h2>Êtes-vous prêt à prendre 15 minutes cette semaine pour regarder votre situation avec Serujan?</h2>
+      <div class="quiz-options">
+        <button type="button" data-answer="commit" data-value="oui">Oui, je suis prêt</button>
+        <button type="button" data-answer="commit" data-value="plus-tard">Pas maintenant</button>
+      </div>
+    </div>
+
+    <div class="quiz-step quiz-result" data-step="qualified">
+      <div class="quiz-badge">✓</div>
+      <h2>Bonne nouvelle : vous pourriez être admissible.</h2>
+      <p>Dernière étape : complétez votre demande (2 minutes) pour réserver votre analyse de 15 minutes avec Serujan.</p>
+      <button type="button" class="btn btn-primary btn-lg" id="quiz-continue">Compléter ma demande →</button>
+    </div>
+
+    <div class="quiz-step quiz-result" data-step="not-owner">
+      <h2>Merci pour votre intérêt.</h2>
+      <p>Cette solution utilise l'équité d'une propriété, elle est donc réservée aux propriétaires. Si votre situation change, nous serons heureux de vous aider.</p>
+      <button type="button" class="btn btn-ghost-dark" data-close-quiz>Fermer</button>
+    </div>
+
+    <div class="quiz-step quiz-result" data-step="later">
+      <h2>Pas de problème.</h2>
+      <p>Quand vous serez prêt, revenez vérifier votre admissibilité ou appelez Serujan directement au <a href="tel:5147016171">514-701-6171</a>.</p>
+      <button type="button" class="btn btn-ghost-dark" data-close-quiz>Fermer</button>
+    </div>
+  </div>
+</div>
 
 <a href="#admissibilite" class="sticky-cta">Vérifier mon admissibilité →</a>
 
