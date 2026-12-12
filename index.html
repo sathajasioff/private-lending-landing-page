@@ -13,7 +13,7 @@
 <body>
 
 <header class="site-header" id="top">
-  <div class="topbar">Chaque dossier est analysé personnellement par Serujan, courtier hypothécaire · <a href="tel:5147016171">514-701-6171</a></div>
+  <div class="topbar"><span class="topbar-star">★</span> Chaque dossier est analysé personnellement par Serujan · <a href="tel:5147016171">514-701-6171</a></div>
   <div class="container header-inner">
     <a href="#top" class="logo" aria-label="Xperto Hypothèques – accueil">
       <img src="https://files.leadconnectorhq.com/file/6a6664e9fddfeb1aa9c232cd/77b7483d-9d9a-4ff9-bd6c-7f790b219be6-1.webp" alt="Xperto – Équipe Héritage" width="120" height="69">
@@ -21,12 +21,13 @@
     <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
       <a href="#solution">La solution</a>
       <a href="#etapes">Comment ça marche</a>
-      <a href="#temoignages">Témoignages</a>
+      <a href="#calculator">Simulateur</a>
+      <a href="#temoignages">Avis</a>
       <a href="#a-propos">À propos</a>
       <a href="#faq">FAQ</a>
     </nav>
     <div class="header-actions">
-      <a href="#admissibilite" class="btn btn-primary btn-sm">Vérifier mon admissibilité</a>
+      <a href="#admissibilite" class="btn btn-accent btn-sm">Vérifier mon admissibilité</a>
       <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
@@ -38,28 +39,28 @@
 
   <!-- HERO -->
   <section class="hero">
+    <div class="blob blob-1" aria-hidden="true"></div>
+    <div class="blob blob-2" aria-hidden="true"></div>
     <div class="container hero-grid">
       <div class="hero-copy">
         <div class="social-proof-pill">
           <img src="https://files.leadconnectorhq.com/file/6b1689ec671301f30943d7ae/capital-raising-challenge.png" alt="" class="avatars">
-          <span><span class="stars">★★★★★</span> 300+ propriétaires québécois ont vérifié leur admissibilité</span>
+          <span><span class="stars">★★★★★</span> 300+ propriétaires ont vérifié leur admissibilité</span>
         </div>
-        <h1>Libérez-vous de vos dettes.<br><span class="accent">Reprenez le contrôle de votre situation financière.</span></h1>
-        <p class="lead">Chez Xperto, nous aidons les propriétaires québécois à se libérer de leurs dettes en réduisant leurs paiements mensuels jusqu'à 60&nbsp;%.</p>
-        <p class="lead-2">Notre expertise : utiliser l'équité de votre maison pour regrouper vos cartes de crédit, marges de crédit et prêts en un seul paiement, même lorsque la banque a dit non.</p>
+        <h1>Libérez-vous de vos dettes.<br><span class="accent">Reprenez le contrôle.</span></h1>
+        <p class="lead">Chez Xperto, nous aidons les propriétaires québécois à se libérer de leurs dettes en réduisant leurs paiements mensuels <strong>jusqu'à 60&nbsp;%</strong>.</p>
+        <p class="lead-2">Notre spécialité : utiliser <strong>l'équité de votre maison</strong> pour regrouper vos cartes de crédit, marges et prêts en <strong>un seul paiement</strong>, même lorsque la banque a dit non.</p>
         <div class="hero-ctas">
-          <a href="#admissibilite" class="btn btn-gold btn-lg">Vérifier mon admissibilité <span aria-hidden="true">→</span></a>
-
+          <a href="#admissibilite" class="btn btn-accent btn-lg">Vérifier mon admissibilité</a>
         </div>
         <ul class="hero-checks">
-          <li>Sans vérification de crédit</li>
-          <li>Sans documents</li>
+          <li>100&nbsp;% gratuit</li>
           <li>Sans engagement</li>
+          <li>Sans vérification de crédit</li>
         </ul>
       </div>
       <div class="hero-visual">
-        <div class="vsl hero-vsl">
-          <p class="vsl-label">🔊 Activez le son : Serujan vous explique tout en 2 minutes</p>
+        <div class="vsl">
           <div class="vsl-frame">
             <video id="vsl" controls playsinline preload="metadata">
               <source src="https://files.leadconnectorhq.com/file/6a66ca5f847bbd8a6427ca24/666c4a1194d44264afdadbf8-2.mp4" type="video/mp4">
@@ -69,28 +70,37 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
             </button>
           </div>
-        </div>
-        <div class="hero-cards">
-        <div class="float-card float-1">
-          <span class="float-icon">✓</span>
-          <div><strong>1 seul paiement</strong><span>cartes, marges et prêts regroupés</span></div>
-        </div>
-        <div class="float-card float-2">
-          <span class="float-icon gold">★</span>
-          <div><strong>Refus bancaire?</strong><span>Des options existent encore</span></div>
-        </div>
+          <p class="vsl-label">🔊 Activez le son : Serujan vous explique tout en 2 minutes</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- STATS -->
-  <section class="stats-bar">
-    <div class="container stats-inner">
-      <div><strong>10+</strong><span>années d'expérience hypothécaire</span></div>
-      <div><strong>300+</strong><span>propriétaires ont vérifié leur admissibilité</span></div>
-      <div><strong>jusqu'à 60&nbsp;%</strong><span>de paiements mensuels en moins*</span></div>
-      <div><strong>5,0 ★</strong><span>note de nos clients</span></div>
+  <!-- BENEFITS -->
+  <section class="section benefits" id="solution">
+    <div class="container">
+      <div class="section-head">
+        <h2>Un seul paiement. <span class="accent">Plus d'air</span> chaque mois.</h2>
+        <p>Si votre maison vaut plus que votre hypothèque, cette différence peut rembourser vos cartes, marges et prêts. Résultat : un seul paiement, à un taux bien plus bas.</p>
+      </div>
+      <div class="benefit-cards">
+        <article class="bcard">
+          <div class="bcard-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l6 6 4-4 8 8"/><path d="M15 17h6v-6"/></svg></div>
+          <h3>Des paiements réduits</h3>
+          <p>Jusqu'à 60&nbsp;% de paiements mensuels en moins pour vivre, épargner ou respirer.</p>
+        </article>
+        <article class="bcard bcard-featured">
+          <div class="bcard-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></div>
+          <h3>Un seul paiement</h3>
+          <p>Cartes, marges et prêts regroupés dans votre hypothèque. Une date, un montant, fini le stress.</p>
+        </article>
+        <article class="bcard">
+          <div class="bcard-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></div>
+          <h3>Un crédit qui remonte</h3>
+          <p>Cartes et marges remboursées : un meilleur dossier de crédit avec le temps.</p>
+          <p class="bcard-note">Ce n'est pas une faillite ni une proposition de consommateur.</p>
+        </article>
+      </div>
     </div>
   </section>
 
@@ -105,50 +115,88 @@
       </div>
     </div>
   </section>
+
   <!-- PAIN -->
   <section class="section">
     <div class="container narrow">
-      <p class="eyebrow">Vous reconnaissez-vous?</p>
-      <h2>Vous payez chaque mois… mais vos dettes ne baissent jamais?</h2>
+      <div class="section-head">
+        <h2>Vous payez chaque mois… <span class="accent">mais vos dettes ne baissent jamais?</span></h2>
+      </div>
       <ul class="checklist">
         <li>Vous faites plusieurs paiements par mois et vous perdez le fil.</li>
         <li>Le solde de vos cartes ne bouge presque pas, malgré vos efforts.</li>
         <li>Votre marge de crédit est au maximum.</li>
-        <li>Votre banque a refusé de vous aider, ou ne vous a jamais proposé de solution.</li>
+        <li>Votre banque a refusé de vous aider.</li>
         <li>Vous êtes travailleur autonome et les banques ne comprennent pas vos revenus.</li>
         <li>Les fins de mois sont stressantes, même avec un bon salaire.</li>
       </ul>
-      <p class="callout">Au moins 2 cases cochées? <strong>Votre maison pourrait être la solution que vous cherchez.</strong></p>
+      <p class="callout">Au moins 2 cases cochées? <strong>Votre maison pourrait être la solution.</strong></p>
     </div>
   </section>
 
-  <!-- COST OF WAITING -->
-  <section class="section section-dark">
-    <div class="container split">
-      <div>
-        <p class="eyebrow eyebrow-light">Le coût de l'attente</p>
-        <h2>Chaque mois d'attente vous coûte de l'argent.</h2>
-        <p>À environ 20&nbsp;% d'intérêt, une dette de 30&nbsp;000&nbsp;$ sur vos cartes de crédit vous coûte près de 500&nbsp;$ par mois en intérêts seulement.</p>
-        <p>Pendant ce temps, l'équité de votre maison dort. Elle pourrait rembourser ces dettes et ramener vos paiements à un seul montant, beaucoup plus bas.</p>
-        <a href="#admissibilite" class="btn btn-light">Voir combien je pourrais économiser <span aria-hidden="true">→</span></a>
+  <!-- COST OF WAITING (dark block) -->
+  <section class="section section-tight">
+    <div class="container">
+      <div class="dark-block">
+        <div class="dark-badge">
+          <strong>~500&nbsp;$</strong>
+          <span>par mois</span>
+        </div>
+        <div class="dark-copy">
+          <p class="eyebrow">Le coût de l'attente</p>
+          <h2>Chaque mois d'attente vous coûte de l'argent.</h2>
+          <p class="dark-sub">À environ 20&nbsp;% d'intérêt, 30&nbsp;000&nbsp;$ sur vos cartes, c'est près de 500&nbsp;$ par mois en intérêts seulement : 6&nbsp;000&nbsp;$ par année qui ne réduisent pas votre dette.</p>
+          <p>Pendant ce temps, l'équité de votre maison dort. Elle pourrait tout rembourser et ramener vos paiements à un seul montant, beaucoup plus bas.</p>
+          <div class="dark-ctas">
+            <a href="#calculator" class="btn btn-white">Calculer mes économies</a>
+            <a href="#admissibilite" class="btn btn-outline-light">Vérifier mon admissibilité</a>
+          </div>
+          <p class="fineprint">Exemple illustratif. Les montants réels varient selon chaque situation.</p>
+        </div>
       </div>
-      <div class="stat-grid">
-        <div class="stat"><strong>~500&nbsp;$</strong><span>perdus en intérêts chaque mois</span></div>
-        <div class="stat"><strong>6&nbsp;000&nbsp;$</strong><span>par année, sans réduire la dette</span></div>
-        <div class="stat stat-wide"><strong>1 seul paiement</strong><span>au taux hypothécaire, bien plus bas</span></div>
-        <p class="fineprint">Exemple illustratif. Les montants réels varient selon chaque situation.</p>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="section section-soft" id="etapes">
+    <div class="container">
+      <div class="section-head">
+        <h2>Comment ça <span class="accent">fonctionne?</span></h2>
+        <p>Aucune pression. Pas de termes confus. Seulement un accompagnement personnalisé.</p>
       </div>
+      <div class="steps">
+        <article class="step">
+          <div class="step-art"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="12" y="8" width="40" height="48" rx="6"/><path d="M22 22h20M22 32h20M22 42h12"/><circle cx="46" cy="46" r="10" class="fill"/><path d="M41 46l4 4 6-7" class="check"/></svg></div>
+          <h3><span class="num">1</span> Vérifiez votre admissibilité</h3>
+          <p>Répondez à quelques questions sur vos dettes et votre propriété (2 minutes). Aucune vérification de crédit, aucun document.</p>
+        </article>
+        <article class="step">
+          <div class="step-art"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="14" width="34" height="26" rx="5"/><path d="M42 22l14-7v24l-14-7"/><path d="M18 50h16M26 40v10"/></svg></div>
+          <h3><span class="num">2</span> Votre analyse de 15 minutes</h3>
+          <p>Une vraie discussion avec Serujan, pas un appel de vente. Il examine votre situation et vous explique honnêtement vos options.</p>
+        </article>
+        <article class="step">
+          <div class="step-art"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 50V30M22 50V20M34 50V34M46 50V14"/><path d="M8 54h48"/><path d="M12 24l12-10 10 12 18-16" class="accent-line"/></svg></div>
+          <h3><span class="num">3</span> Votre plan personnalisé</h3>
+          <p>Un montant précis à regrouper, un nouveau paiement mensuel réduit et un échéancier clair.</p>
+        </article>
+        <article class="step">
+          <div class="step-art"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 30L32 10l24 20"/><path d="M14 26v28h36V26"/><path d="M26 54V40h12v14"/><circle cx="48" cy="16" r="8" class="fill"/><path d="M44 16l3 3 5-6" class="check"/></svg></div>
+          <h3><span class="num">4</span> Vos dettes regroupées</h3>
+          <p>Nous présentons votre dossier à notre réseau de prêteurs. Quelques semaines plus tard, vous n'avez plus qu'un seul paiement.</p>
+        </article>
+      </div>
+      <div class="center step-cta"><a href="#admissibilite" class="btn btn-accent btn-lg">Commencer l'étape 1</a></div>
     </div>
   </section>
 
   <!-- CALCULATOR -->
   <div class="calc-section">
     <div class="container">
-      <div class="section-head">
-        <p class="eyebrow eyebrow-light">Simulateur d'économies</p>
-        <h2>Combien pourriez-vous économiser chaque mois?</h2>
-        <p>Entrez vos dettes et votre propriété. Obtenez une estimation en moins d'une minute.</p>
+      <div class="title-card">
+        <h2>Simulateur <span class="accent">d'économies</span></h2>
       </div>
+      <p class="calc-intro">Ce simulateur vous permet d'estimer vos économies potentielles en regroupant vos dettes dans votre hypothèque.</p>
     </div>
 <section class="private-lending-calculator-only" id="calculator">
   <style>
@@ -574,6 +622,37 @@
       .plc-nav { flex-direction: column-reverse; align-items: stretch; }
       .plc-btn { width: 100%; }
     }
+    /* ===== Light theme (Xperto / ZenFi-style) — style overrides only ===== */
+    .private-lending-calculator-only { color: #0B1B3F; --line: #E3E8F0; --muted: #52627B; }
+    .plc-box { background: #FFFFFF; border: 1px solid #E3E8F0; border-radius: 36px; box-shadow: 0 24px 60px rgba(7,26,68,.08); backdrop-filter: none; -webkit-backdrop-filter: none; }
+    .plc-step-pill { background: #FFFFFF; border-color: #E3E8F0; color: #52627B; }
+    .plc-step-pill span { border-color: #C9D2E2; }
+    .plc-step-pill.active, .plc-step-pill.done { background: #071A44; border-color: #071A44; color: #FFFFFF; }
+    .plc-step-line { background: #C9D2E2; }
+    .plc-panel-head h3 { color: #071A44; }
+    .plc-panel-head p { color: #52627B; }
+    .plc-card { background: #F7F8FB; border-color: #E3E8F0; }
+    .plc-row label { color: #071A44; }
+    .plc-value { color: #155EEF; }
+    .plc-range-minmax { color: #6B7890; }
+    .plc-input { background: #FFFFFF; border-color: #D5DDEA; color: #071A44; }
+    .plc-input::placeholder { color: #8A96AB; }
+    .plc-input:focus { border-color: #155EEF; box-shadow: 0 0 0 3px rgba(21,94,239,.15); }
+    .plc-total-box { background: #EEF4FF; border-color: #C9DAFF; }
+    .plc-total-box small, .plc-result small, .plc-summary-main small { color: #155EEF; }
+    .plc-total-box strong, .plc-result strong, .plc-summary-main strong, .plc-summary-split strong { color: #071A44; }
+    .plc-note { color: #52627B; }
+    .plc-result { background: #F7F8FB; border-color: #E3E8F0; }
+    .plc-summary-main { background: #EEF4FF; border-color: #C9DAFF; }
+    .plc-summary-split div { background: #FFFFFF; border-color: #E3E8F0; }
+    .plc-detail-box { background: #F7F8FB; border-color: #E3E8F0; color: #3B4A63; }
+    .plc-detail-box strong { color: #071A44; }
+    .plc-cta-box { background: #071A44; border-color: #071A44; }
+    .plc-btn-primary, .plc-btn-gold { background: #071A44 !important; color: #FFFFFF !important; border: 1px solid #071A44 !important; box-shadow: 0 10px 24px rgba(7,26,68,.2) !important; }
+    .plc-btn-primary:hover, .plc-btn-gold:hover { background: #1C1968 !important; color: #FFFFFF !important; }
+    .plc-cta-box .plc-btn-primary { background: #DCE7FF !important; color: #071A44 !important; border-color: #DCE7FF !important; }
+    .plc-cta-box .plc-btn-primary:hover { background: #FFFFFF !important; color: #071A44 !important; }
+    .plc-btn-secondary { color: #071A44; border-color: #C9D2E2; }
   </style>
 
   <div class="plc-container">
@@ -1044,44 +1123,12 @@
 </section>
   </div>
 
-  <!-- SOLUTION + BENEFITS -->
-  <section class="section" id="solution">
-    <div class="container">
-      <div class="section-head">
-        <p class="eyebrow">La solution</p>
-        <h2>Faites travailler l'équité de votre maison.</h2>
-        <p>Si votre maison vaut plus que ce que vous devez sur votre hypothèque, cette différence peut rembourser vos cartes, marges et prêts. Résultat : un seul paiement hypothécaire, à un taux bien plus bas.</p>
-      </div>
-      <div class="cards-3">
-        <article class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></div>
-          <h3>Un seul paiement</h3>
-          <p>Fini les multiples échéances. Un paiement par mois, simple à gérer.</p>
-        </article>
-        <article class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l6 6 4-4 8 8"/><path d="M15 17h6v-6"/></svg></div>
-          <h3>Jusqu'à 60&nbsp;% de paiements en moins</h3>
-          <p>Plus d'argent dans vos poches chaque mois pour vivre, épargner ou respirer.</p>
-        </article>
-        <article class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></div>
-          <h3>Un crédit qui remonte</h3>
-          <p>Cartes et marges remboursées : un meilleur dossier de crédit avec le temps.</p>
-        </article>
-      </div>
-      <div class="banner">
-        <strong>Ce n'est pas une faillite. Ce n'est pas une proposition de consommateur.</strong>
-        <span>Vous remboursez vos dettes au complet et vous protégez votre dossier.</span>
-      </div>
-    </div>
-  </section>
-
   <!-- QUALIFIER -->
-  <section class="section section-soft">
+  <section class="section">
     <div class="container">
       <div class="section-head">
-        <p class="eyebrow">Est-ce pour vous?</p>
-        <h2>Cette analyse est réservée aux propriétaires sérieux.</h2>
+        <h2>Est-ce <span class="accent">pour vous?</span></h2>
+        <p>Cette analyse est réservée aux propriétaires sérieux de régler leurs dettes.</p>
       </div>
       <div class="fit">
         <div class="fit-yes">
@@ -1105,104 +1152,106 @@
     </div>
   </section>
 
-  <!-- PROCESS -->
-  <section class="section" id="etapes">
-    <div class="container">
-      <div class="section-head">
-        <p class="eyebrow">Comment ça fonctionne</p>
-        <h2>Quatre étapes simples pour y voir plus clair.</h2>
-        <p>Aucune pression. Pas de termes confus. Seulement un accompagnement personnalisé.</p>
-      </div>
-      <ol class="steps">
-        <li><span class="num">1</span><h3>Vérifiez votre admissibilité</h3><p>2 minutes. Aucune vérification de crédit, aucun document à fournir.</p></li>
-        <li><span class="num">2</span><h3>Votre analyse de 15 minutes</h3><p>Une vraie discussion avec un spécialiste, pas un appel de vente.</p></li>
-        <li><span class="num">3</span><h3>Votre plan personnalisé</h3><p>Un montant précis, un paiement mensuel réduit et un échéancier clair.</p></li>
-        <li><span class="num">4</span><h3>Vos dettes regroupées</h3><p>Nous présentons votre dossier à notre réseau de prêteurs. Quelques semaines plus tard, un seul paiement.</p></li>
-      </ol>
-    </div>
-  </section>
-
   <!-- SURVEY -->
-  <section class="section section-form" id="admissibilite">
-    <div class="container form-wrap">
-      <div class="form-intro">
-        <p class="highlight">✓ Bonne nouvelle : vous pourriez être admissible. Complétez votre demande ci-contre.</p>
-        <p class="eyebrow eyebrow-light">Étape 1 · 2 minutes</p>
-        <h2>Vérifiez votre admissibilité.</h2>
-        <p>Répondez à quelques questions sur votre propriété et vos dettes. Si votre dossier correspond, vous pourrez réserver votre analyse de 15 minutes avec Serujan.</p>
-        <h3>Pendant votre analyse, vous obtenez :</h3>
-        <ul class="ticks">
-          <li>Une estimation de l'équité disponible dans votre maison</li>
-          <li>Le montant que vous pourriez économiser chaque mois</li>
-          <li>Vos options, même après un refus bancaire</li>
-          <li>Un plan clair, que vous alliez de l'avant ou non</li>
-        </ul>
-        <p class="microcopy light">Gratuit · Sans engagement · Vidéo ou téléphone</p>
-      </div>
-      <div class="form-card">
-        <div class="form-card-head">
-          <strong>Votre demande de financement</strong>
-          <span>Remplissez les étapes ci-dessous</span>
+  <section class="section section-tight" id="admissibilite">
+    <div class="container">
+      <div class="form-block">
+        <div class="form-intro">
+          <p class="highlight">✓ Bonne nouvelle : vous pourriez être admissible. Complétez votre demande ci-contre.</p>
+          <p class="eyebrow">Étape 1 · 2 minutes</p>
+          <h2>Vérifiez votre admissibilité.</h2>
+          <p>Répondez à quelques questions sur votre propriété et vos dettes. Si votre dossier correspond, vous pourrez réserver votre analyse de 15 minutes avec Serujan.</p>
+          <h3>Pendant votre analyse, vous obtenez :</h3>
+          <ul class="ticks">
+            <li>Une estimation de l'équité disponible dans votre maison</li>
+            <li>Le montant que vous pourriez économiser chaque mois</li>
+            <li>Vos options, même après un refus bancaire</li>
+            <li>Un plan clair, que vous alliez de l'avant ou non</li>
+          </ul>
+          <p class="microcopy">Gratuit · Sans engagement · Vidéo ou téléphone</p>
         </div>
-        <iframe src="https://links.leadgenprime.com/widget/survey/eHEMEBLiexVV2uEUenDK" style="border:none;width:100%;" scrolling="no" id="eHEMEBLiexVV2uEUenDK" title="survey" data-cookie-consent="true" data-cookie-consent-provider="auto"></iframe>
-        <p class="form-fallback">Le questionnaire ne s'affiche pas? <a href="https://links.leadgenprime.com/widget/survey/eHEMEBLiexVV2uEUenDK" target="_blank" rel="noopener">Ouvrir le formulaire</a></p>
+        <div class="form-card">
+          <div class="form-card-head">
+            <strong>Votre demande de financement</strong>
+            <span>Remplissez les étapes ci-dessous</span>
+          </div>
+          <iframe src="https://links.leadgenprime.com/widget/survey/eHEMEBLiexVV2uEUenDK" style="border:none;width:100%;" scrolling="no" id="eHEMEBLiexVV2uEUenDK" title="survey" data-cookie-consent="true" data-cookie-consent-provider="auto"></iframe>
+          <p class="form-fallback">Le questionnaire ne s'affiche pas? <a href="https://links.leadgenprime.com/widget/survey/eHEMEBLiexVV2uEUenDK" target="_blank" rel="noopener">Ouvrir le formulaire</a></p>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- TESTIMONIALS -->
-  <section class="section" id="temoignages">
+  <section class="section section-soft" id="temoignages">
     <div class="container">
       <div class="section-head">
-        <p class="eyebrow">Leurs expériences</p>
-        <h2>Ils cherchaient une autre solution. Voici leur expérience.</h2>
+        <h2>Ce que nos clients <span class="accent">disent de nous</span></h2>
+        <p>Des témoignages sur l'accompagnement de Serujan.</p>
       </div>
       <div class="reviews">
         <article class="review">
-          <div class="stars" aria-label="5 étoiles sur 5">★★★★★</div>
+          <div class="review-top"><img src="https://files.leadconnectorhq.com/file/6a664d0a847bbd8a6467a716/6a3901f4f6fbdfe06c0fb44f-1.webp" alt="" loading="lazy"><div><strong>Morgan M</strong><span class="stars" aria-label="5 étoiles sur 5">★★★★★</span></div></div>
           <blockquote>Serujan a toujours fait preuve d'un grand professionnalisme, de courtoisie et d'une disponibilité exceptionnelle tout au long de notre projet. Que ce soit pour travailler avec un prêteur privé ou pour refinancer notre propriété, il a offert un service remarquable.</blockquote>
-          <div class="reviewer"><img src="https://files.leadconnectorhq.com/file/6a664d0a847bbd8a6467a716/6a3901f4f6fbdfe06c0fb44f-1.webp" alt="" loading="lazy"><strong>Morgan M</strong></div>
         </article>
         <article class="review">
-          <div class="stars" aria-label="5 étoiles sur 5">★★★★★</div>
+          <div class="review-top"><img src="https://files.leadconnectorhq.com/file/6a664d0a9eb8e1b1cc58321b/6a3901366a6dd1b69a924f1a-1.webp" alt="" loading="lazy"><div><strong>Ghazi Manai</strong><span class="stars" aria-label="5 étoiles sur 5">★★★★★</span></div></div>
           <blockquote>Sans aucun doute, le meilleur courtier hypothécaire spécialisé en financement alternatif à Montréal! Rien n'est trop complexe ni trop difficile pour Serujan. Je le recommande fortement.</blockquote>
-          <div class="reviewer"><img src="https://files.leadconnectorhq.com/file/6a664d0a9eb8e1b1cc58321b/6a3901366a6dd1b69a924f1a-1.webp" alt="" loading="lazy"><strong>Ghazi Manai</strong></div>
         </article>
         <article class="review">
-          <div class="stars" aria-label="5 étoiles sur 5">★★★★★</div>
+          <div class="review-top"><img src="https://files.leadconnectorhq.com/file/6a3902f6c50697c411e2fa60/jdscbue.png" alt="" loading="lazy"><div><strong>Jean-Noël Guenot</strong><span class="stars" aria-label="5 étoiles sur 5">★★★★★</span></div></div>
           <blockquote>Serujan a su trouver une solution de financement adaptée à ma situation, même si j'étais travailleur autonome depuis moins de deux ans, une situation qui limite habituellement les possibilités d'obtenir un prêt hypothécaire conventionnel.</blockquote>
-          <div class="reviewer"><img src="https://files.leadconnectorhq.com/file/6a3902f6c50697c411e2fa60/jdscbue.png" alt="" loading="lazy"><strong>Jean-Noël Guenot</strong></div>
         </article>
         <article class="review">
-          <div class="stars" aria-label="5 étoiles sur 5">★★★★★</div>
+          <div class="review-top"><img src="https://files.leadconnectorhq.com/file/6a39013bc50697c411e2bfde/hdsvfesuyv.png" alt="" loading="lazy"><div><strong>Ange Iradukunda</strong><span class="stars" aria-label="5 étoiles sur 5">★★★★★</span></div></div>
           <blockquote>C'est un courtier hypothécaire fiable et son service à la clientèle est tout simplement exceptionnel. Les clients que je lui réfère sont toujours très satisfaits de leur expérience.</blockquote>
-          <div class="reviewer"><img src="https://files.leadconnectorhq.com/file/6a39013bc50697c411e2bfde/hdsvfesuyv.png" alt="" loading="lazy"><strong>Ange Iradukunda</strong></div>
         </article>
       </div>
       <p class="fineprint center">Chaque situation est unique. Ces témoignages ne garantissent pas un résultat similaire.</p>
     </div>
   </section>
 
-  <!-- ABOUT -->
-  <section class="section section-soft" id="a-propos">
-    <div class="container about">
-      <img class="about-photo" src="https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/5OXP14RP4QHGscOp7yx4/media/78e954f1-ddd1-4df2-b89e-ee6b6d515ff6.png" alt="Serujan Kanesalingam, courtier hypothécaire" loading="lazy">
+  <!-- BIG CTA BLOCK -->
+  <section class="cta-block">
+    <div class="blob blob-3" aria-hidden="true"></div>
+    <div class="container cta-grid">
       <div>
-        <p class="eyebrow">Qui va vous accompagner?</p>
-        <h2>Je m'appelle Serujan Kanesalingam.</h2>
-        <p>Avec plus de 10 ans d'expérience en financement hypothécaire, je comprends à quel point il peut être stressant de vivre avec un niveau d'endettement élevé. Et lorsqu'une banque refuse votre demande, la situation peut sembler encore plus difficile.</p>
+        <h2>Profitez de votre <span class="accent">analyse gratuite</span> de 15 minutes.</h2>
+        <p>Chaque mois qui passe, ce sont des centaines de dollars en intérêts. Voyez maintenant si votre maison peut tout changer.</p>
+        <a href="#admissibilite" class="btn btn-dark btn-lg">Vérifier mon admissibilité</a>
+      </div>
+      <ul class="cta-list">
+        <li>L'équité disponible dans votre maison</li>
+        <li>Le montant que vous pourriez économiser</li>
+        <li>Vos options, même après un refus bancaire</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="a-propos">
+    <div class="container about">
+      <figure class="team-card">
+        <img src="https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/5OXP14RP4QHGscOp7yx4/media/78e954f1-ddd1-4df2-b89e-ee6b6d515ff6.png" alt="Serujan Kanesalingam, courtier hypothécaire" loading="lazy">
+        <figcaption>
+          <div><strong>Serujan Kanesalingam</strong><span>Courtier hypothécaire</span></div>
+          <p>Plus de 10 ans d'expérience en financement hypothécaire et alternatif.</p>
+        </figcaption>
+      </figure>
+      <div class="about-copy">
+        <h2>Des conseils <span class="accent">adaptés à votre situation.</span></h2>
+        <p>Je comprends à quel point il peut être stressant de vivre avec un niveau d'endettement élevé. Et lorsqu'une banque refuse votre demande, la situation peut sembler encore plus difficile.</p>
         <p>Mon objectif est simple : vous offrir des conseils clairs et honnêtes, et trouver des solutions concrètes, peu importe la complexité de votre situation : travail autonome, revenus complexes ou crédit imparfait.</p>
-        <a href="#admissibilite" class="btn btn-primary">Parler de ma situation <span aria-hidden="true">→</span></a>
+        <a href="#admissibilite" class="btn btn-accent">Parler de ma situation</a>
       </div>
     </div>
   </section>
 
   <!-- FAQ -->
-  <section class="section" id="faq">
+  <section class="section section-soft" id="faq">
     <div class="container narrow">
       <div class="section-head">
-        <p class="eyebrow">FAQ</p>
-        <h2>Vos questions, répondues clairement.</h2>
+        <h2>Questions <span class="accent">fréquentes</span></h2>
       </div>
       <div class="faq">
         <details><summary>Est-ce que ça va affecter mon crédit?</summary><p>La vérification d'admissibilité n'implique aucune vérification de crédit. Une fois vos cartes et marges remboursées, votre dossier de crédit peut même s'améliorer avec le temps.</p></details>
@@ -1213,16 +1262,6 @@
         <details><summary>La consultation est-elle gratuite?</summary><p>Oui. L'analyse de 15 minutes est entièrement gratuite, sans obligation et sans vérification de crédit.</p></details>
         <details><summary>Combien de temps avant que mes dettes soient regroupées?</summary><p>En général, quelques semaines après l'approbation de votre dossier par le prêteur.</p></details>
       </div>
-    </div>
-  </section>
-
-  <!-- FINAL CTA -->
-  <section class="final-cta">
-    <div class="container narrow center">
-      <h2>Dans 15 minutes, vous saurez exactement où vous en êtes.</h2>
-      <p>Chaque mois qui passe, ce sont des centaines de dollars en intérêts. Prenez 15 minutes maintenant pour voir si votre maison peut tout changer.</p>
-      <a href="#admissibilite" class="btn btn-light btn-lg">Vérifier mon admissibilité <span aria-hidden="true">→</span></a>
-      <p class="microcopy light">Sans vérification de crédit · Sans documents · Sans engagement</p>
     </div>
   </section>
 
@@ -1248,12 +1287,11 @@
     <div>
       <h3>Mentions</h3>
       <p>Licence de courtier #237514</p>
-      <p class="fineprint">Sous réserve d'admissibilité et d'approbation du prêteur. Les résultats varient selon chaque situation. Les économies dépendent de vos dettes, de votre taux et de la durée d'amortissement.</p>
+      <p class="fineprint">Sous réserve d'admissibilité et d'approbation du prêteur. Les résultats varient selon chaque situation. Les économies dépendent de vos dettes, de votre taux et de la durée d'amortissement. Allonger l'amortissement peut augmenter le total des intérêts payés.</p>
     </div>
   </div>
   <div class="container footer-bottom">© <span id="year">2026</span> Xperto Hypothèques. Tous droits réservés.</div>
 </footer>
-
 
 <!-- Bridge for the calculator's GHL_POPUP_BUTTON_SELECTOR: opens the eligibility popup -->
 <div id="button-UFNr-E_soT0" hidden><button type="button" data-open-quiz>Prendre rendez-vous</button></div>
@@ -1324,6 +1362,7 @@
     </div>
   </div>
 </div>
+
 
 <a href="#admissibilite" class="sticky-cta">Vérifier mon admissibilité →</a>
 
